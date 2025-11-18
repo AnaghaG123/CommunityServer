@@ -1,0 +1,68 @@
+{
+  "community": [
+    {
+      "id": "5ac4",
+      "headName": "Muraleedharan Pillai J",
+      "houseName": "Aryam",
+      "houseNo": "206",
+      "address": "Kollam",
+      "phoneNo": "9400949581",
+      "numberOfMembers": "6",
+      "members": "Arya G, Anagha G, Girija Kumary L, Vishnu Raj R, Avyuktha V",
+      "fund": "1000"
+    },
+    {
+      "id": "9537",
+      "headName": "Muleedharan Nair",
+      "houseName": "Kannankara",
+      "houseNo": "144",
+      "address": "Kollam",
+      "phoneNo": "9407788234",
+      "numberOfMembers": "6",
+      "members": "Sree Parvathy G , Sree Lekshmi G, Geetha Kumary L, Prashanth, Daksha S P ",
+      "fund": "20000"
+    },
+    {
+      "id": "0496",
+      "headName": "Farah",
+      "houseName": "Farah Manzil",
+      "houseNo": "123",
+      "address": "Thiruvananthapuram",
+      "phoneNo": "9419401570",
+      "numberOfMembers": "4",
+      "members": "Muhammed, Dany M F, Diana M F",
+      "fund": "2000"
+    },
+    {
+      "id": "a80c",
+      "headName": "bsjx",
+      "houseName": "sdc",
+      "houseNo": "sc",
+      "address": "cdc",
+      "phoneNo": "sc",
+      "numberOfMembers": "csd",
+      "members": "dd",
+      "fund": "1000"
+    }
+  ],
+  "expenses": [
+    {
+      "expenseTitle": "Scholarship",
+      "amount": 10000,
+      "date": "2025-11-23",
+      "id": "16b3"
+    },
+    {
+      "id": "60a9",
+      "expenseTitle": "df",
+      "amount": 1000,
+      "date": "2025-11-28"
+    },
+    {
+      "id": "6bde",
+      "expenseTitle": "xsc",
+      "amount": 10000,
+      "date": "2025-11-09"
+    }
+  ]
+}
